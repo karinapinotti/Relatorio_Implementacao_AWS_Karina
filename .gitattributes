@@ -1,0 +1,7 @@
+*.tf linguist-detectable=true
+*.yml linguist-detectable=true
+*.yaml linguist-detectable=true
+*.sh linguist-detectable=true
+
+*.md linguist-detectable=false
+*.txt linguist-detectable=false
